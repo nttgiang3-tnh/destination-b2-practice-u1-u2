@@ -32,6 +32,7 @@ button:disabled{background:#90a4c4;cursor:default}.score{font-size:21px;font-wei
 .hint{font-size:clamp(18px,2.2vw,25px);font-weight:700;line-height:1.45;max-width:92%}
 .word{font-size:42px;font-weight:800;color:#17457f}.vn{font-size:26px;font-weight:800;color:#e65100}
 textarea{width:100%;min-height:220px;font-size:19px;line-height:1.6;padding:14px;border:2px solid #17457f;border-radius:12px}
+.support{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0}.support .box{border:2px solid #17457f;border-radius:12px;padding:14px 18px;font-size:18px;line-height:1.65;background:#fff}.support h3{margin:0 0 8px;color:#17457f;font-size:21px}.guide ol{margin:8px 0 0 22px;padding:0}.guide li{margin:6px 0}@media(max-width:700px){.support{grid-template-columns:1fr}}
 .sample{display:none;background:#e8f7e8;border-left:6px solid #2e7d32;padding:14px 18px;font-size:18px;line-height:1.7}
 .report{border:3px solid #17457f;border-radius:16px;padding:20px;font-size:20px;line-height:1.8;margin-top:30px}
 footer{text-align:center;padding:22px;font-size:16px;color:#555}
@@ -48,10 +49,32 @@ footer{text-align:center;padding:22px;font-size:16px;color:#555}
 <section>
 <div class="part">F. WRITING — Part 4</div>
 <div class="instr">Write a paragraph of about 150 words about your ideal holiday destination. Use the outline to help you.</div>
-<div class="theory"><b>Gợi ý:</b> <span class="en">Where is it?</span>: ở đâu • <span class="en">How do you get there?</span>: đi bằng gì • <span class="en">What can you do there?</span>: làm gì ở đó • <span class="en">Why do you love it?</span>: vì sao thích. Dùng present simple cho sự thật, <span class="en">would like to</span> cho mong muốn, từ nối <span class="en">first, also, however, in conclusion</span>.</div>
+<div class="theory guide"><b>Hướng dẫn viết từng bước (khoảng 150 từ):</b>
+<ol>
+<li><b>Mở đoạn (1–2 câu):</b> giới thiệu điểm đến lí tưởng — <span class="en">Where is it?</span>: nó ở đâu, nổi tiếng vì điều gì.</li>
+<li><b>Thân đoạn (5–7 câu):</b> <span class="en">How do you get there?</span>: đi bằng phương tiện gì, mất bao lâu • <span class="en">What can you do there?</span>: 2–3 hoạt động cụ thể • <span class="en">What is it like?</span>: cảnh vật, con người, đồ ăn.</li>
+<li><b>Kết đoạn (1–2 câu):</b> <span class="en">Why do you love it?</span>: vì sao em thích nơi này, cảm xúc/mong muốn quay lại.</li>
+<li><b>Kiểm tra lại:</b> đủ khoảng 150 từ (120–180), mỗi câu có chủ ngữ + động từ, dùng từ nối để các ý mạch lạc.</li>
+</ol></div>
+<div class="support">
+<div class="box"><h3>Useful Grammar</h3>
+• <span class="en">My ideal holiday destination is...</span>: điểm đến lí tưởng của em là...<br>
+• <span class="en">I would travel there by train / coach / ferry.</span>: em sẽ đi bằng tàu/xe khách/phà.<br>
+• <span class="en">I would like to + V</span>: em muốn... • <span class="en">I could + V</span>: em có thể...<br>
+• Present simple cho sự thật: <span class="en">The island has...</span> / <span class="en">Local people are...</span><br>
+• Present continuous cho điều đang diễn ra: <span class="en">The town is becoming more popular.</span><br>
+• Từ nối: <span class="en">first</span>: đầu tiên, <span class="en">also</span>: ngoài ra, <span class="en">however</span>: tuy nhiên, <span class="en">because</span>: bởi vì, <span class="en">in conclusion</span>: kết lại.</div>
+<div class="box"><h3>Useful Vocabulary</h3>
+• <span class="en">destination</span>: điểm đến • <span class="en">journey</span>: hành trình • <span class="en">trip</span>: chuyến đi<br>
+• <span class="en">book a ticket</span>: đặt vé • <span class="en">set off</span>: khởi hành • <span class="en">arrive in/at</span>: đến nơi<br>
+• <span class="en">sightseeing</span>: tham quan • <span class="en">go on an excursion</span>: đi tham quan ngắn<br>
+• <span class="en">breathtaking view</span>: cảnh đẹp ngoạn mục • <span class="en">peaceful</span>: yên bình<br>
+• <span class="en">local people</span>: người dân địa phương • <span class="en">fresh seafood</span>: hải sản tươi<br>
+• <span class="en">unforgettable</span>: khó quên • <span class="en">escape from the busy city</span>: thoát khỏi thành phố bận rộn</div>
+</div>
 <textarea id="para" placeholder="Write your paragraph here (about 150 words)..."></textarea>
-<div><button onclick="checkPara()">Check Answer</button> <span class="score" id="paraScore"></span></div>
-<div class="sample" id="sample"><b>Bài mẫu tham khảo:</b><br>My ideal holiday destination is a small island in the south of Vietnam. I would travel there by train and then by ferry, because the journey itself is part of the adventure. On the island, I could swim in clear blue water, cycle along quiet roads and eat fresh seafood in small family restaurants. In the evening, I would watch the sun set over the sea. I love this place because life there is slow and peaceful, very different from the busy city. The local people are friendly, and the air is clean. In conclusion, my ideal holiday is not about luxury hotels; it is about nature, good food and time with the people I love. (132 words)</div>
+<div><button onclick="checkPara()">Check Answer</button><button onclick="toggleModel()" id="modelBtn">Show Model</button> <span class="score" id="paraScore"></span></div>
+<div class="sample" id="sample"><b>Model — Bài mẫu tham khảo:</b><br>My ideal holiday destination is a small island in the south of Vietnam. I would travel there by train and then by ferry, because the journey itself is part of the adventure. On the island, I could swim in clear blue water, cycle along quiet roads and eat fresh seafood in small family restaurants. In the evening, I would watch the sun set over the sea. I love this place because life there is slow and peaceful, very different from the busy city. The local people are friendly, and the air is clean. In conclusion, my ideal holiday is not about luxury hotels; it is about nature, good food and time with the people I love. (132 words)</div>
 </section>
 <div class="report" id="report"><b>📋 REPORT CARD</b><br><span id="reportBody">Complete each part and press Check Answer. Your scores will appear here.</span></div>
 </main>
@@ -112,8 +135,8 @@ function updateReport(){
 function checkPara(){
  const t=document.getElementById('para').value.trim();const n=t?t.split(/\s+/).length:0;
  document.getElementById('paraScore').textContent='Words: '+n+(n>=120&&n<=180?' ✅ Độ dài đạt (khoảng 150 từ).':' ⚠️ Hãy viết khoảng 150 từ (120–180).');
- document.getElementById('sample').style.display='block';
 }
+function toggleModel(){const m=document.getElementById('sample');const show=m.style.display!=='block';m.style.display=show?'block':'none';document.getElementById('modelBtn').textContent=show?'Hide Model':'Show Model';}
 let timerInt=null;
 function startTimer(){let s=3600;document.getElementById('timerBtn').disabled=true;
  timerInt=setInterval(()=>{s--;const m=String(Math.floor(s/60)).padStart(2,'0'),ss=String(s%60).padStart(2,'0');
